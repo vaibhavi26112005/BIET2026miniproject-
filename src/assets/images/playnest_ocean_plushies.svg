@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#f7fcff"/>
+      <stop offset="100%" stop-color="#e3f0f8"/>
+    </radialGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b698a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3b698a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Ground shadows -->
+  <ellipse cx="220" cy="456" rx="110" ry="20" fill="url(#sh)"/>
+  <ellipse cx="424" cy="466" rx="126" ry="22" fill="url(#sh)"/>
+  <ellipse cx="620" cy="456" rx="98" ry="18" fill="url(#sh)"/>
+
+  <!-- Plush 1: Coral Octopus (Left) -->
+  <g transform="translate(115, 232)">
+    <path d="M24 186 Q6 218 32 224 Q52 228 60 198" fill="#fb7185" stroke="#e1586f" stroke-width="2.5"/>
+    <path d="M58 192 Q50 232 80 230 Q100 228 96 196" fill="#fda4af" stroke="#e1586f" stroke-width="2.5"/>
+    <path d="M108 196 Q104 232 134 228 Q154 226 146 192" fill="#fda4af" stroke="#e1586f" stroke-width="2.5"/>
+    <path d="M144 186 Q156 226 184 218 Q200 212 182 184" fill="#fb7185" stroke="#e1586f" stroke-width="2.5"/>
+    <ellipse cx="105" cy="112" rx="90" ry="92" fill="#fda4af" stroke="#e1586f" stroke-width="3"/>
+    <ellipse cx="82" cy="72" rx="34" ry="22" fill="#fecdd3" opacity="0.7" transform="rotate(-18 82 72)"/>
+    <circle cx="72" cy="122" r="9" fill="#1e293b"/>
+    <circle cx="138" cy="122" r="9" fill="#1e293b"/>
+    <circle cx="69" cy="119" r="3" fill="#fff"/>
+    <circle cx="135" cy="119" r="3" fill="#fff"/>
+    <ellipse cx="52" cy="138" rx="13" ry="8" fill="#f43f5e" opacity="0.35"/>
+    <ellipse cx="158" cy="138" rx="13" ry="8" fill="#f43f5e" opacity="0.35"/>
+    <path d="M90 138 Q105 154 120 138" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Plush 2: Sky-Blue Whale (Center Hero) -->
+  <g transform="translate(278, 174)">
+    <!-- Water spout puff -->
+    <path d="M144 50 C134 18, 108 18, 114 38 C122 36, 134 42, 144 50 Z" fill="#bae6fd" stroke="#7dd3fc" stroke-width="2"/>
+    <path d="M146 50 C156 18, 182 18, 176 38 C168 36, 156 42, 146 50 Z" fill="#bae6fd" stroke="#7dd3fc" stroke-width="2"/>
+    <!-- Tail fluke -->
+    <path d="M232 214 C274 202, 290 162, 266 154 C248 164, 236 182, 224 204 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2.5"/>
+    <path d="M232 214 C274 226, 296 250, 272 260 C252 252, 238 236, 224 218 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="2.5"/>
+    <!-- Side flipper -->
+    <ellipse cx="94" cy="242" rx="34" ry="18" fill="#0ea5e9" transform="rotate(-18 94 242)"/>
+    <!-- Chubby body -->
+    <path d="M28 190 C28 84, 236 74, 250 182 C256 238, 220 278, 142 280 C68 282, 28 242, 28 190 Z" fill="#60a5fa" stroke="#2563eb" stroke-width="3"/>
+    <!-- Cream corduroy belly -->
+    <path d="M40 218 C80 202, 194 202, 232 222 C214 268, 174 280, 142 280 C88 280, 50 256, 40 218 Z" fill="#f8fafc"/>
+    <path d="M84 214 L84 268 M116 210 L116 276 M148 210 L148 278 M180 212 L180 272" stroke="#cbd5e1" stroke-width="2" opacity="0.65"/>
+    <!-- Highlight -->
+    <ellipse cx="110" cy="128" rx="46" ry="22" fill="#bfdbfe" opacity="0.55" transform="rotate(-14 110 128)"/>
+    <!-- Cute face -->
+    <circle cx="88" cy="182" r="9.5" fill="#0f172a"/>
+    <circle cx="85" cy="178" r="3" fill="#fff"/>
+    <circle cx="176" cy="182" r="9.5" fill="#0f172a"/>
+    <circle cx="173" cy="178" r="3" fill="#fff"/>
+    <ellipse cx="64" cy="196" rx="14" ry="8" fill="#fda4af" opacity="0.55"/>
+    <ellipse cx="200" cy="196" rx="14" ry="8" fill="#fda4af" opacity="0.55"/>
+    <path d="M114 198 Q132 214 150 198" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Plush 3: Mint Sea Turtle (Right) -->
+  <g transform="translate(526, 266)">
+    <!-- Flippers -->
+    <ellipse cx="48" cy="166" rx="34" ry="15" fill="#6ee7b7" stroke="#059669" stroke-width="2.5" transform="rotate(-24 48 166)"/>
+    <ellipse cx="144" cy="166" rx="34" ry="15" fill="#6ee7b7" stroke="#059669" stroke-width="2.5" transform="rotate(24 144 166)"/>
+    <!-- Domed turtle shell -->
+    <path d="M22 146 C22 52, 174 52, 174 146 C174 166, 22 166, 22 146 Z" fill="#10b981" stroke="#047857" stroke-width="3"/>
+    <!-- Hexagonal shell patches -->
+    <polygon points="98,74 128,90 128,122 98,136 68,122 68,90" fill="#34d399" stroke="#047857" stroke-width="2.5"/>
+    <path d="M68 90 L38 106 M128 90 L158 106 M98 136 L98 160 M68 122 L34 138 M128 122 L162 138" stroke="#047857" stroke-width="2.5"/>
+    <!-- Smiling turtle head -->
+    <circle cx="96" cy="146" r="46" fill="#a7f3d0" stroke="#059669" stroke-width="3"/>
+    <circle cx="78" cy="142" r="7.5" fill="#0f172a"/>
+    <circle cx="114" cy="142" r="7.5" fill="#0f172a"/>
+    <circle cx="76" cy="139" r="2.5" fill="#fff"/>
+    <circle cx="112" cy="139" r="2.5" fill="#fff"/>
+    <ellipse cx="64" cy="154" rx="9" ry="5.5" fill="#fca5a5" opacity="0.6"/>
+    <ellipse cx="128" cy="154" rx="9" ry="5.5" fill="#fca5a5" opacity="0.6"/>
+    <path d="M84 158 Q96 170 108 158" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

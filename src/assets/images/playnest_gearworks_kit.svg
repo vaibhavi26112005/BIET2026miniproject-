@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="100%" stop-color="#ece9e2"/>
+    </radialGradient>
+    <linearGradient id="board" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e9eef5"/>
+    </linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="496" rx="292" ry="26" fill="url(#sh)"/>
+  <!-- Pegboard base -->
+  <rect x="148" y="138" width="504" height="332" rx="24" fill="url(#board)" stroke="#cbd5e1" stroke-width="4"/>
+  <!-- Peg hole grid -->
+  <g fill="#cbd5e1">
+    <circle cx="196" cy="184" r="6"/><circle cx="246" cy="184" r="6"/><circle cx="554" cy="184" r="6"/><circle cx="604" cy="184" r="6"/>
+    <circle cx="196" cy="234" r="6"/><circle cx="604" cy="234" r="6"/>
+    <circle cx="196" cy="378" r="6"/><circle cx="604" cy="378" r="6"/>
+    <circle cx="196" cy="428" r="6"/><circle cx="246" cy="428" r="6"/><circle cx="554" cy="428" r="6"/><circle cx="604" cy="428" r="6"/>
+  </g>
+  <!-- Gear 1: Large Coral Gear (Left) -->
+  <g transform="translate(298, 294)">
+    <g fill="#fb7185" stroke="#be123c" stroke-width="3">
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(0)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(36)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(72)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(108)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(144)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(180)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(216)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(252)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(288)"/>
+      <rect x="-14" y="-108" width="28" height="30" rx="5" transform="rotate(324)"/>
+      <circle r="84"/>
+    </g>
+    <circle r="54" fill="#ffe4e6" stroke="#be123c" stroke-width="2.5"/>
+    <circle r="22" fill="#f43f5e"/>
+    <circle r="9" fill="#ffffff"/>
+    <!-- Crank handle -->
+    <rect x="-7" y="18" width="14" height="58" rx="7" fill="#0f172a"/>
+    <circle cx="0" cy="70" r="14" fill="#facc15" stroke="#ca8a04" stroke-width="3"/>
+  </g>
+  <!-- Gear 2: Medium Cobalt Gear (Top Center-Right) -->
+  <g transform="translate(454, 224)">
+    <g fill="#3b82f6" stroke="#1d4ed8" stroke-width="3">
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(15)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(60)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(105)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(150)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(195)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(240)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(285)"/>
+      <rect x="-12" y="-82" width="24" height="24" rx="4" transform="rotate(330)"/>
+      <circle r="62"/>
+    </g>
+    <circle r="38" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+    <circle r="16" fill="#2563eb"/>
+    <circle r="7" fill="#fff"/>
+  </g>
+  <!-- Gear 3: Amber Gear (Bottom Right) -->
+  <g transform="translate(476, 366)">
+    <g fill="#f59e0b" stroke="#b45309" stroke-width="3">
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(0)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(40)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(80)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(120)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(160)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(200)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(240)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(280)"/>
+      <rect x="-12" y="-88" width="24" height="26" rx="4" transform="rotate(320)"/>
+      <circle r="68"/>
+    </g>
+    <circle r="42" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+    <circle r="17" fill="#d97706"/>
+    <circle r="7" fill="#fff"/>
+  </g>
+  <!-- Gear 4: Teal Small Gear (Far Right) -->
+  <g transform="translate(580, 294)">
+    <g fill="#14b8a6" stroke="#0f766e" stroke-width="3">
+      <rect x="-9" y="-58" width="18" height="20" rx="4" transform="rotate(30)"/>
+      <rect x="-9" y="-58" width="18" height="20" rx="4" transform="rotate(90)"/>
+      <rect x="-9" y="-58" width="18" height="20" rx="4" transform="rotate(150)"/>
+      <rect x="-9" y="-58" width="18" height="20" rx="4" transform="rotate(210)"/>
+      <rect x="-9" y="-58" width="18" height="20" rx="4" transform="rotate(270)"/>
+      <rect x="-9" y="-58" width="18" height="20" rx="4" transform="rotate(330)"/>
+      <circle r="42"/>
+    </g>
+    <circle r="24" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+    <circle r="10" fill="#0d9488"/>
+  </g>
+  <!-- Loose Purple Gear leaning in front -->
+  <g transform="translate(216, 480) scale(0.85, 0.45)">
+    <circle r="54" fill="#a855f7" stroke="#7e22ce" stroke-width="4"/>
+    <circle r="20" fill="#f3e8ff"/>
+  </g>
+  <g transform="translate(596, 480) scale(0.82, 0.44)">
+    <circle r="48" fill="#22c55e" stroke="#15803d" stroke-width="4"/>
+    <circle r="18" fill="#dcfce7"/>
+  </g>
+</svg>

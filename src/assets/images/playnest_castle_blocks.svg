@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#f8f9ff"/>
+      <stop offset="100%" stop-color="#e5eaf6"/>
+    </radialGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#312e81" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#312e81" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="496" rx="280" ry="28" fill="url(#sh)"/>
+
+  <!-- Left Turret -->
+  <rect x="206" y="252" width="110" height="222" fill="#c084fc" fill-opacity="0.72" stroke="#7e22ce" stroke-width="3.5" rx="6"/>
+  <rect x="220" y="268" width="82" height="82" fill="#e9d5ff" fill-opacity="0.55" stroke="#7e22ce" stroke-width="2" rx="4"/>
+  <rect x="220" y="368" width="82" height="88" fill="#e9d5ff" fill-opacity="0.55" stroke="#7e22ce" stroke-width="2" rx="4"/>
+  <polygon points="200,252 261,132 322,252" fill="#fb7185" fill-opacity="0.82" stroke="#be123c" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Flag left -->
+  <line x1="261" y1="132" x2="261" y2="86" stroke="#b45309" stroke-width="4"/>
+  <polygon points="261,88 308,104 261,120" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+
+  <!-- Right Turret -->
+  <rect x="484" y="252" width="110" height="222" fill="#38bdf8" fill-opacity="0.72" stroke="#0369a1" stroke-width="3.5" rx="6"/>
+  <rect x="498" y="268" width="82" height="82" fill="#bae6fd" fill-opacity="0.55" stroke="#0369a1" stroke-width="2" rx="4"/>
+  <rect x="498" y="368" width="82" height="88" fill="#bae6fd" fill-opacity="0.55" stroke="#0369a1" stroke-width="2" rx="4"/>
+  <polygon points="478,252 539,132 600,252" fill="#fbbf24" fill-opacity="0.85" stroke="#b45309" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Flag right -->
+  <line x1="539" y1="132" x2="539" y2="86" stroke="#b45309" stroke-width="4"/>
+  <polygon points="539,88 586,104 539,120" fill="#34d399" stroke="#047857" stroke-width="2"/>
+
+  <!-- Center Main Castle Keep -->
+  <rect x="316" y="294" width="168" height="180" fill="#2dd4bf" fill-opacity="0.72" stroke="#0f766e" stroke-width="3.5" rx="6"/>
+  <rect x="316" y="218" width="168" height="76" fill="#60a5fa" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="3.5" rx="6"/>
+  <!-- Battlements -->
+  <rect x="316" y="192" width="38" height="28" fill="#fde047" fill-opacity="0.86" stroke="#b45309" stroke-width="3" rx="3"/>
+  <rect x="381" y="192" width="38" height="28" fill="#fb7185" fill-opacity="0.86" stroke="#be123c" stroke-width="3" rx="3"/>
+  <rect x="446" y="192" width="38" height="28" fill="#fde047" fill-opacity="0.86" stroke="#b45309" stroke-width="3" rx="3"/>
+  <!-- Arched Castle Gate -->
+  <path d="M358 474 L358 394 A42 42 0 0 1 442 394 L442 474 Z" fill="#1e3a8a" fill-opacity="0.78" stroke="#0f172a" stroke-width="3"/>
+  <!-- Window panes -->
+  <rect x="342" y="236" width="44" height="40" fill="#dbeafe" fill-opacity="0.75" stroke="#1d4ed8" stroke-width="2" rx="4"/>
+  <rect x="414" y="236" width="44" height="40" fill="#dbeafe" fill-opacity="0.75" stroke="#1d4ed8" stroke-width="2" rx="4"/>
+  <!-- Loose magnetic tiles in foreground -->
+  <rect x="116" y="424" width="66" height="66" rx="6" fill="#4ade80" fill-opacity="0.76" stroke="#15803d" stroke-width="3" transform="rotate(-12 149 457)"/>
+  <rect x="130" y="438" width="38" height="38" rx="4" fill="#bbf7d0" fill-opacity="0.6" stroke="#15803d" stroke-width="2" transform="rotate(-12 149 457)"/>
+  <polygon points="618,488 656,416 694,488" fill="#f472b6" fill-opacity="0.78" stroke="#be185d" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="646" y="458" width="62" height="36" rx="4" fill="#fcd34d" fill-opacity="0.82" stroke="#b45309" stroke-width="3" transform="rotate(8 677 476)"/>
+</svg>

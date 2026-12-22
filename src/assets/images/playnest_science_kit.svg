@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="70%">
+      <stop offset="0%" stop-color="#f7fffb"/>
+      <stop offset="100%" stop-color="#e4f0ec"/>
+    </radialGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e423d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1e423d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="492" rx="302" ry="26" fill="url(#sh)"/>
+
+  <!-- Conical Flask (Left) -->
+  <g transform="translate(152, 276)">
+    <path d="M52 0 L92 0 L92 56 L138 190 Q144 206 126 206 L18 206 Q0 206 6 190 L52 56 Z" fill="#e0f2fe" fill-opacity="0.65" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M29 124 L115 124 L134 188 Q138 200 124 200 L20 200 Q6 200 10 188 Z" fill="#34d399" fill-opacity="0.88"/>
+    <rect x="44" y="-6" width="56" height="14" rx="7" fill="#bae6fd" stroke="#0284c7" stroke-width="3"/>
+    <circle cx="52" cy="156" r="8" fill="#a7f3d0"/><circle cx="88" cy="176" r="6" fill="#a7f3d0"/><circle cx="72" cy="88" r="10" fill="#6ee7b7" opacity="0.8"/>
+    <circle cx="66" cy="54" r="7" fill="#6ee7b7" opacity="0.7"/>
+  </g>
+
+  <!-- Test Tube Rack (Center) -->
+  <g transform="translate(316, 174)">
+    <!-- 4 colorful bubbling test tubes -->
+    <g>
+      <rect x="24" y="28" width="40" height="236" rx="20" fill="#f0f9ff" stroke="#64748b" stroke-width="3.5"/>
+      <path d="M26 140 L62 140 L62 244 A18 18 0 0 1 26 244 Z" fill="#38bdf8"/>
+      <rect x="20" y="18" width="48" height="16" rx="5" fill="#0284c7"/>
+      <circle cx="44" cy="112" r="7" fill="#7dd3fc"/>
+    </g>
+    <g>
+      <rect x="86" y="28" width="40" height="236" rx="20" fill="#f0f9ff" stroke="#64748b" stroke-width="3.5"/>
+      <path d="M88 120 L124 120 L124 244 A18 18 0 0 1 88 244 Z" fill="#fb7185"/>
+      <rect x="82" y="18" width="48" height="16" rx="5" fill="#e11d48"/>
+      <circle cx="106" cy="94" r="8" fill="#fda4af"/>
+    </g>
+    <g>
+      <rect x="148" y="28" width="40" height="236" rx="20" fill="#f0f9ff" stroke="#64748b" stroke-width="3.5"/>
+      <path d="M150 156 L186 156 L186 244 A18 18 0 0 1 150 244 Z" fill="#fbbf24"/>
+      <rect x="144" y="18" width="48" height="16" rx="5" fill="#d97706"/>
+      <circle cx="168" cy="130" r="6" fill="#fde68a"/>
+    </g>
+    <g>
+      <rect x="210" y="28" width="40" height="236" rx="20" fill="#f0f9ff" stroke="#64748b" stroke-width="3.5"/>
+      <path d="M212 106 L248 106 L248 244 A18 18 0 0 1 212 244 Z" fill="#a855f7"/>
+      <rect x="206" y="18" width="48" height="16" rx="5" fill="#7e22ce"/>
+      <circle cx="230" cy="80" r="7" fill="#d8b4fe"/>
+    </g>
+    <!-- Yellow plastic rack bars -->
+    <rect x="0" y="186" width="274" height="22" rx="8" fill="#facc15" stroke="#ca8a04" stroke-width="3"/>
+    <rect x="0" y="282" width="274" height="24" rx="8" fill="#f59e0b" stroke="#b45309" stroke-width="3"/>
+    <rect x="8" y="196" width="14" height="90" fill="#eab308" stroke="#b45309" stroke-width="2.5"/>
+    <rect x="252" y="196" width="14" height="90" fill="#eab308" stroke="#b45309" stroke-width="2.5"/>
+  </g>
+
+  <!-- Magnifying Glass (Right) -->
+  <g transform="translate(616, 304) rotate(22)">
+    <rect x="28" y="72" width="22" height="96" rx="11" fill="#2563eb" stroke="#1e3a8a" stroke-width="3"/>
+    <circle cx="39" cy="28" r="56" fill="#e0f2fe" fill-opacity="0.72" stroke="#f97316" stroke-width="11"/>
+    <path d="M12 4 A34 34 0 0 1 56 -2" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Kids Safety Goggles (Front Center-Right) -->
+  <g transform="translate(362, 412)">
+    <rect x="0" y="8" width="150" height="58" rx="22" fill="#e0f2fe" fill-opacity="0.78" stroke="#0f172a" stroke-width="6"/>
+    <path d="M58 66 Q75 44 92 66" fill="#e4f0ec" stroke="#0f172a" stroke-width="5"/>
+    <line x1="20" y1="26" x2="48" y2="26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <line x1="100" y1="26" x2="128" y2="26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

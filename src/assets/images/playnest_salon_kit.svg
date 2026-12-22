@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="70%">
+      <stop offset="0%" stop-color="#fff8fb"/>
+      <stop offset="100%" stop-color="#f6e6ee"/>
+    </radialGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9d4f72" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9d4f72" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="492" rx="306" ry="26" fill="url(#sh)"/>
+
+  <!-- Pastel Vanity Tray -->
+  <rect x="116" y="424" width="568" height="68" rx="30" fill="#fce7f3" stroke="#f472b6" stroke-width="3.5"/>
+  <rect x="136" y="438" width="528" height="40" rx="18" fill="#ffffff" stroke="#fbcfe8" stroke-width="2"/>
+
+  <!-- Round Hand Mirror (Left) -->
+  <g transform="translate(226, 286) rotate(-14)">
+    <rect x="-14" y="54" width="28" height="122" rx="14" fill="#f472b6" stroke="#db2777" stroke-width="3"/>
+    <circle cx="0" cy="0" r="82" fill="#f9a8d4" stroke="#db2777" stroke-width="4"/>
+    <circle cx="0" cy="0" r="64" fill="#e0f2fe" stroke="#fbcfe8" stroke-width="3"/>
+    <path d="M-38 -28 L12 -50 M-44 -4 L38 -42" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- Wooden Hair Dryer (Center) -->
+  <g transform="translate(384, 240)">
+    <rect x="-14" y="38" width="44" height="156" rx="18" fill="#c084fc" stroke="#9333ea" stroke-width="3.5" transform="rotate(14 8 100)"/>
+    <path d="M-92 -28 L58 -42 C96 -44, 114 44, 58 44 L-92 30 Z" fill="#f472b6" stroke="#db2777" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="-92" cy="1" rx="18" ry="30" fill="#fce7f3" stroke="#db2777" stroke-width="3"/>
+    <circle cx="48" cy="1" r="24" fill="#e9d5ff" stroke="#9333ea" stroke-width="2.5"/>
+    <circle cx="-12" cy="86" r="10" fill="#fde047" stroke="#ca8a04" stroke-width="2.5"/>
+  </g>
+
+  <!-- Perfume Bottle (Right-Center) -->
+  <g transform="translate(526, 266)">
+    <rect x="0" y="54" width="84" height="122" rx="28" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+    <rect x="14" y="72" width="56" height="86" rx="18" fill="#fef9c3" opacity="0.8"/>
+    <rect x="28" y="32" width="28" height="24" rx="4" fill="#e5e7eb" stroke="#64748b" stroke-width="2.5"/>
+    <circle cx="42" cy="18" r="16" fill="#fb7185" stroke="#be123c" stroke-width="2.5"/>
+  </g>
+
+  <!-- Wooden Comb & Lipstick (Foreground) -->
+  <g transform="translate(262, 404) rotate(-8)">
+    <rect x="0" y="0" width="136" height="32" rx="10" fill="#7dd3fc" stroke="#0284c7" stroke-width="2.5"/>
+    <g fill="#7dd3fc" stroke="#0284c7" stroke-width="2">
+      <rect x="14" y="28" width="9" height="30" rx="3"/><rect x="30" y="28" width="9" height="30" rx="3"/>
+      <rect x="46" y="28" width="9" height="30" rx="3"/><rect x="62" y="28" width="9" height="30" rx="3"/>
+      <rect x="78" y="28" width="9" height="30" rx="3"/><rect x="94" y="28" width="9" height="30" rx="3"/>
+      <rect x="110" y="28" width="9" height="30" rx="3"/>
+    </g>
+  </g>
+  <!-- Play Lipstick -->
+  <g transform="translate(462, 366)">
+    <rect x="0" y="36" width="38" height="62" rx="6" fill="#0f172a"/>
+    <rect x="4" y="18" width="30" height="22" rx="3" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+    <path d="M8 18 L8 -6 Q24 -16 30 0 L30 18 Z" fill="#f43f5e" stroke="#be123c" stroke-width="2"/>
+  </g>
+  <!-- Hair Clip bow -->
+  <g transform="translate(612, 396) rotate(12)">
+    <ellipse cx="0" cy="0" rx="22" ry="14" fill="#c084fc" stroke="#7e22ce" stroke-width="2"/>
+    <ellipse cx="36" cy="0" rx="22" ry="14" fill="#c084fc" stroke="#7e22ce" stroke-width="2"/>
+    <circle cx="18" cy="0" r="9" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+  </g>
+</svg>

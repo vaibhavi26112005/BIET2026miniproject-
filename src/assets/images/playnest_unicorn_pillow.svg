@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#fffaf5"/>
+      <stop offset="100%" stop-color="#f2e8df"/>
+    </radialGradient>
+    <linearGradient id="horn" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5b342"/>
+      <stop offset="50%" stop-color="#f7da7c"/>
+      <stop offset="100%" stop-color="#fff0b8"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f6eef7"/>
+      <stop offset="100%" stop-color="#e7dae9"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c637e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c637e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="482" rx="260" ry="34" fill="url(#shadow)"/>
+  <!-- Rainbow tail -->
+  <path d="M565 322 C635 305, 675 352, 652 396 C620 390, 588 370, 558 345 Z" fill="#f9a8d4"/>
+  <path d="M572 342 C638 334, 670 378, 636 420 C606 408, 578 388, 556 364 Z" fill="#fde68a"/>
+  <path d="M565 362 C618 368, 636 408, 608 438 C584 422, 562 400, 548 378 Z" fill="#93c5fd"/>
+  <!-- Cute rounded legs/paws -->
+  <ellipse cx="268" cy="452" rx="44" ry="30" fill="#f3e8ff" stroke="#e2d1ee" stroke-width="2"/>
+  <ellipse cx="512" cy="452" rx="44" ry="30" fill="#f3e8ff" stroke="#e2d1ee" stroke-width="2"/>
+  <path d="M236 462 Q268 476 300 462" fill="none" stroke="#c084fc" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M480 462 Q512 476 544 462" fill="none" stroke="#c084fc" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Rainbow mane behind neck -->
+  <ellipse cx="326" cy="190" rx="50" ry="36" fill="#fda4af" transform="rotate(-18 326 190)"/>
+  <ellipse cx="354" cy="218" rx="46" ry="32" fill="#fcd34d" transform="rotate(-8 354 218)"/>
+  <ellipse cx="378" cy="252" rx="46" ry="30" fill="#86efac" transform="rotate(6 378 252)"/>
+  <ellipse cx="394" cy="288" rx="42" ry="26" fill="#93c5fd" transform="rotate(14 394 288)"/>
+  <ellipse cx="400" cy="316" rx="34" ry="22" fill="#c4b5fd" transform="rotate(18 400 316)"/>
+  <!-- Plump bolster hug-pillow body -->
+  <rect x="206" y="256" width="376" height="202" rx="101" fill="url(#body)" stroke="#e4d6e8" stroke-width="3"/>
+  <!-- Soft belly patch -->
+  <ellipse cx="412" cy="402" rx="126" ry="44" fill="#fff7fb" opacity="0.85"/>
+  <!-- Unicorn head -->
+  <ellipse cx="268" cy="238" rx="108" ry="96" fill="url(#body)" stroke="#e4d6e8" stroke-width="3"/>
+  <!-- Golden spiral horn -->
+  <polygon points="244,154 274,64 294,152" fill="url(#horn)" stroke="#d49c2f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M254 134 L288 122 M259 112 L284 102 M265 92 L280 86" stroke="#c88d1f" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Ears -->
+  <path d="M202 178 C178 126, 214 118, 232 158 Z" fill="#ffffff" stroke="#e4d6e8" stroke-width="3"/>
+  <path d="M208 168 C196 140, 212 136, 222 158 Z" fill="#fbcfe8"/>
+  <path d="M300 156 C318 110, 356 124, 336 176 Z" fill="#ffffff" stroke="#e4d6e8" stroke-width="3"/>
+  <path d="M308 158 C320 132, 338 140, 326 168 Z" fill="#fbcfe8"/>
+  <!-- Pastel forehead tuft -->
+  <path d="M236 160 C252 142, 286 142, 294 170 C276 168, 256 178, 238 184 Z" fill="#f9a8d4"/>
+  <path d="M214 174 C228 154, 252 156, 256 178 C240 176, 226 184, 216 194 Z" fill="#7dd3fc"/>
+  <!-- Snout -->
+  <ellipse cx="222" cy="272" rx="46" ry="34" fill="#fdf2f8" stroke="#f0d6e6" stroke-width="2"/>
+  <ellipse cx="208" cy="268" rx="4.5" ry="3.5" fill="#d48aa9"/>
+  <ellipse cx="234" cy="268" rx="4.5" ry="3.5" fill="#d48aa9"/>
+  <!-- Rosy cheeks & sleepy embroidered eyes -->
+  <ellipse cx="294" cy="262" rx="20" ry="12" fill="#fbcfe8" opacity="0.75"/>
+  <ellipse cx="188" cy="252" rx="14" ry="9" fill="#fbcfe8" opacity="0.65"/>
+  <path d="M270 232 Q290 250 310 230" fill="none" stroke="#475569" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M298 238 L307 248 M286 242 L291 253" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <path d="M196 226 Q210 240 226 224" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <!-- Little wing & embroidered star -->
+  <path d="M402 326 C428 282, 482 288, 488 318 C472 324, 464 338, 444 342 C424 348, 408 342, 402 326 Z" fill="#fef3c7" stroke="#f3d88b" stroke-width="2.5"/>
+  <polygon points="448,376 454,390 469,391 457,401 461,416 448,408 435,416 439,401 427,391 442,390" fill="#fde047" stroke="#eab308" stroke-width="1.5"/>
+  <!-- Decorative subtle sparkles -->
+  <circle cx="144" cy="148" r="6" fill="#fbcfe8"/>
+  <circle cx="628" cy="176" r="8" fill="#bae6fd"/>
+  <circle cx="662" cy="240" r="5" fill="#fde68a"/>
+</svg>

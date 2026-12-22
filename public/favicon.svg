@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <g transform="translate(8, 12)">
+    <!-- Left cuff (Deep Navy) -->
+    <rect x="1" y="13" width="7" height="17" rx="2" fill="#0F172A"/>
+    <!-- Right cuff (Vibrant Purple) -->
+    <rect x="40" y="13" width="7" height="17" rx="2" fill="#7C3AED"/>
+    <!-- Left hand arm & palm (Deep Navy) -->
+    <path
+      d="M8 14.5H15.5L21.5 10.5C22.9 9.6 24.7 9.6 26.1 10.5L28 11.7L21.2 16.5C19.8 17.5 19.6 19.4 20.8 20.6C21.8 21.7 23.5 21.8 24.7 20.9L30.5 16.8L38.2 22.8C39.2 23.6 39.4 25 38.6 26C37.9 26.9 36.6 27.1 35.6 26.5L32.8 24.5L34.7 26.7C35.5 27.6 35.4 29 34.4 29.8C33.5 30.5 32.2 30.5 31.3 29.7L29.1 27.9L30.4 29.6C31.1 30.5 30.9 31.8 30 32.4C29.1 33.1 27.8 33 27 32.2L22.5 28.4L15 28.5H8V14.5Z"
+      fill="#0F172A"
+    />
+    <!-- Right hand overlapping upper grip & clasp (Vibrant Purple) -->
+    <path
+      d="M40 14.5H31.8L25.4 10.8C24.2 10.1 22.7 10.2 21.6 11L19.4 12.6L26.8 16.8C28.2 17.6 29.3 18.8 30 20.2L37.5 26.2C38.6 27.1 39.6 27.2 40 26.8V14.5Z"
+      fill="#7C3AED"
+    />
+    <!-- Center clasped fingers highlight (Crisp White separator + Navy clasp) -->
+    <path
+      d="M17.5 26.6L19.5 24.4C20.2 23.6 21.4 23.6 22.1 24.3C22.8 25 22.8 26.2 22.1 26.9L20.1 29.1C19.4 29.9 18.2 29.9 17.5 29.2C16.8 28.5 16.8 27.3 17.5 26.6Z"
+      fill="#7C3AED"
+      stroke="#FFFFFF"
+      stroke-width="1.4"
+    />
+    <path
+      d="M21.2 29.4L22.9 27.5C23.6 26.8 24.7 26.7 25.4 27.4C26.1 28 26.2 29.1 25.5 29.9L23.8 31.8C23.1 32.5 22 32.6 21.3 31.9C20.6 31.3 20.5 30.2 21.2 29.4Z"
+      fill="#7C3AED"
+      stroke="#FFFFFF"
+      stroke-width="1.4"
+    />
+    <path
+      d="M24.8 31.6L26.1 30.2C26.7 29.5 27.7 29.5 28.4 30.1C29 30.7 29 31.7 28.4 32.4L27.1 33.8C26.5 34.4 25.5 34.5 24.8 33.9C24.2 33.3 24.2 32.3 24.8 31.6Z"
+      fill="#7C3AED"
+      stroke="#FFFFFF"
+      stroke-width="1.4"
+    />
+    <!-- Subtle diagonal palm crease for crisp vector legibility -->
+    <path
+      d="M29.4 16.5L22.6 20.7C21.5 21.4 20.1 21 19.6 19.9C19.1 18.8 19.5 17.6 20.5 16.9L26.2 13"
+      stroke="#FFFFFF"
+      stroke-width="1.7"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

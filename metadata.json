@@ -1,0 +1,8 @@
+{
+  "name": "BIZCONNECT AI",
+  "description": "Integrated local business ecosystem connecting businesses, customers, investors, and job seekers with BizTwin AI business intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
